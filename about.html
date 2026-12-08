@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>About | Yantra Naad</title>
+        <meta name="description" content="Meet Yashika Sharma and Anjali Kaushik Sharma, the founders of Yantra Naad.">
+
+        <!-- Link preview when someone shares the site on WhatsApp or Instagram -->
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="About Yantra Naad | Yashika Sharma and Anjali Kaushik Sharma">
+        <meta property="og:description" content="Group and one-to-one sound sessions across Delhi NCR, in English, Hindi and Hinglish. Heal · Align · Transform.">
+        <meta property="og:url" content="https://vidhulika51.github.io/yantra-naad/about.html">
+        <meta property="og:image" content="https://vidhulika51.github.io/yantra-naad/images/preview.jpg">
+        <meta name="theme-color" content="#2B1C14">
+
+        <!-- Fonts: Fraunces for headings, Inter for body text -->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;1,400;1,500&amp;family=Inter:wght@400;600&amp;display=swap">
+        <link rel="icon" href="images/favicon.png">
+        <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!-- Top bar: logo, page links and the menu button -->
+        <header class="navbar">
+            <a class="logo" href="index.html"><img class="logo-img" src="images/logo.png" alt="" width="48" height="48">Yantra Naad</a>
+            <nav id="nav" aria-label="Main">
+                <a href="index.html">Home</a>
+                <a class="active" href="about.html" aria-current="page">About</a>
+                <a href="sessions.html">Sessions</a>
+                <a href="contact.html">Contact</a>
+                <a class="btn" href="contact.html#book">Enquire now</a>
+            </nav>
+            <button class="menu" id="menuBtn" type="button" aria-label="Open menu" aria-controls="drawer" aria-expanded="false"><span class="burger" aria-hidden="true"><span class="line"></span><span class="line"></span><span class="line"></span></span><span class="mtext">Menu</span></button>
+        </header>
+
+        <!-- Full menu that slides in from the right (opened by the Menu button) -->
+        <div class="shade" id="shade"></div>
+        <div class="drawer" id="drawer">
+            <div class="dtop">
+                <p class="dtitle" id="drawerTitle">Menu</p>
+                <button class="dclose" id="closeMenu" type="button" aria-label="Close menu">×</button>
+            </div>
+            <nav aria-label="All pages and sections">
+                <ul>
+                    <li><a href="index.html"><img class="icon" src="images/menu-home.svg" alt="">Home</a></li>
+                    <li>
+                        <a class="active" href="about.html" aria-current="page"><img class="icon" src="images/menu-about-us.svg" alt="">About us</a>
+                        <ul class="sub">
+                            <li><a href="about.html#founders">Meet the founders</a></li>
+                            <li><a href="about.html#where">Where we hold sessions</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="sessions.html"><img class="icon" src="images/menu-sessions.svg" alt="">Sessions</a>
+                        <ul class="sub">
+                            <li><a href="sessions.html#sound-bath">Sound Bath + Guided Meditation</a></li>
+                            <li><a href="sessions.html#brain-entrainment">Brain Entrainment</a></li>
+                            <li><a href="sessions.html#cellular-detox">Cellular Detox</a></li>
+                            <li><a href="sessions.html#space-cleansing">Space Cleansing</a></li>
+                            <li><a href="sessions.html#instruments">Instruments we use</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="sessions.html#upcoming"><img class="icon" src="images/menu-upcoming-sessions.svg" alt="">Upcoming sessions</a></li>
+                    <li><a href="sessions.html#past"><img class="icon" src="images/menu-past-sessions.svg" alt="">Past sessions</a></li>
+                    <li>
+                        <a href="contact.html"><img class="icon" src="images/menu-contact.svg" alt="">Contact</a>
+                        <ul class="sub">
+                            <li><a href="contact.html#book">Enquiry form</a></li>
+                            <li><a href="contact.html#before">Before you come</a></li>
+                            <li><a href="contact.html#faq">FAQs</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <p class="dgroup">Try it</p>
+                <ul>
+                    <li><a href="index.html#quiz"><img class="icon" src="images/menu-find-your-session.svg" alt="">Find your session</a></li>
+                    <li><a href="index.html#reviews"><img class="icon" src="images/menu-reviews.svg" alt="">Reviews</a></li>
+                    <li><a href="index.html#moments"><img class="icon" src="images/menu-session-moments.svg" alt="">Session moments</a></li>
+                    <li><a href="index.html#pause"><img class="icon" src="images/menu-one-minute-pause.svg" alt="">One-minute pause</a></li>
+                </ul>
+                <p class="dgroup">Connect with us</p>
+                <ul>
+                    <li><a href="https://wa.me/919560017319"><img class="icon" src="images/menu-whatsapp.svg" alt="">WhatsApp</a></li>
+                    <li><a href="https://www.instagram.com/yantranaad"><img class="icon" src="images/menu-instagram.svg" alt="">Instagram</a></li>
+                    <li><a href="tel:+919560017319"><img class="icon" src="images/menu-call-us.svg" alt="">Call us</a></li>
+                </ul>
+            </nav>
+            <a class="btn" href="contact.html#book">Enquire now</a>
+            <p class="dtag">Heal · Align · Transform</p>
+        </div>
+        <main>
+
+            <!-- Page title and the meaning of the name -->
+            <section class="banner">
+                <p class="eyebrow">Who we are</p>
+                <h1>About <span class="gold">us</span></h1>
+                <p class="hi" lang="hi">हमारे बारे में</p>
+                <p class="lead">Sound, vibration and conscious living come together at Yantra Naad.</p>
+                <div class="meaning">
+                    <p><span class="dev" lang="sa">यन्त्र</span><span class="bold">Yantra</span>Shakti</p>
+                    <p><span class="dev" lang="sa">नाद</span><span class="bold">Naad</span>Shiva</p>
+                </div>
+                <p class="union">Their divine union is a vibration that heals.</p>
+                <span class="bline"></span>
+            </section>
+
+            <!-- Our story, written by the founders -->
+            <section class="tint">
+                <div class="split">
+                    <div class="polaroid">
+                        <img src="images/watercolour.jpg" alt="Watercolour illustration of a woman with soft flowing waves">
+                        <p class="caption">stillness, in colour</p>
+                    </div>
+                    <div>
+                        <p class="eyebrow">Our story</p>
+                        <h2>A mother-daughter <span class="gold">journey</span></h2>
+                        <p class="hi" lang="hi">माँ-बेटी का सफ़र</p>
+                        <img class="orn" src="images/wave.svg" alt="">
+                        <div class="letter">
+                            <p>Namaste. We are Anjali and Yashika, a mother and daughter.</p>
+                            <p>We were both deeply rooted in yoga. For us, sound vibrational healing is an extension of the calmness, the stillness and the pause that everyone looks for.</p>
+                            <p>After becoming certified Master Practitioners, we founded Yantra Naad: a space for people to pause, reconnect and balance their energies within.</p>
+                            <p class="sign">— Anjali &amp; Yashika</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- What sound healing is, and what makes Yantra Naad different -->
+            <section id="approach">
+                <div class="duo">
+                    <div>
+                        <p class="eyebrow">The practice</p>
+                        <h2>What is sound vibrational <span class="gold">healing?</span></h2>
+                        <img class="orn" src="images/wave.svg" alt="">
+                        <p>It is a way to find calm through therapeutic singing bowls and natural sound instruments. We believe their sacred vibrations help you reconnect with yourself and find emotional and mental balance.</p>
+                        <p>It does not replace medical care. It simply helps bring peace and calm within.</p>
+                    </div>
+                    <div>
+                        <p class="eyebrow">Our difference</p>
+                        <h2>More than <span class="gold">relaxation</span></h2>
+                        <img class="orn" src="images/wave.svg" alt="">
+                        <p>For us, every session is an exchange of sacred and positive intentions. Through meditation, chants and stotras, we bring in Shiv-Shakti energy and help balance the masculine and feminine energy within.</p>
+                        <p>In our sessions we have seen people connect with the five elements within and truly meet themselves. This sacredness is what makes Yantra Naad different.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- The two founders -->
+            <section class="tint" id="founders">
+                <div class="head">
+                    <p class="eyebrow">Mother &amp; daughter</p>
+                    <h2>Meet the <span class="gold">founders</span></h2>
+                    <img class="orn" src="images/wave.svg" alt="">
+                    <p>Sound Vibrational Facilitators and certified Master Practitioners from the No.1 Institute of Sound Healing.</p>
+                </div>
+                <div class="people">
+                    <div class="person">
+                        <img class="arch" src="images/yashika.jpg" alt="Yashika Sharma holding a singing bowl, eyes closed" width="440" height="550">
+                        <h3>Yashika Sharma</h3>
+                        <p>A yoga practitioner and instructor.</p>
+                    </div>
+                    <div class="person">
+                        <img class="arch" src="images/anjali.jpg" alt="Anjali Kaushik Sharma holding a singing bowl, eyes closed" width="440" height="550">
+                        <h3>Anjali Kaushik Sharma</h3>
+                        <p>Has practised and taught yoga for over 16 years.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Where sessions happen -->
+            <section id="where">
+                <div class="center">
+                    <p class="eyebrow">Where we are</p>
+                    <h2>We come to <span class="gold">you</span></h2>
+                    <img class="orn" src="images/wave.svg" alt="">
+                    <p>Yantra Naad has no fixed studio; our sessions are mobile. We hold them at yoga and Pilates studios, wellness centres, gyms, NGOs, schools, colleges and other organisations across Delhi NCR.</p>
+                    <p>For one-to-one sessions, we book and arrange the space ourselves.</p>
+                </div>
+            </section>
+
+            <!-- Final call to action -->
+            <section class="calm">
+                <div class="center">
+                    <p class="eyebrow">Your first step</p>
+                    <h2>Come and <span class="gold">experience it</span></h2>
+                    <img class="orn" src="images/wave.svg" alt="">
+                    <p>Join a group session in Delhi NCR or book a one-to-one session.</p>
+                    <div class="row">
+                        <a class="btn" href="sessions.html">See sessions</a>
+                        <a class="btn o" href="https://wa.me/919560017319">WhatsApp us</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer: contact details and links -->
+        <footer class="footer">
+            <a class="logo flogo" href="index.html"><img src="images/logo.png" alt="" width="96" height="96">Yantra Naad</a>
+            <img class="orn" src="images/wave-light.svg" alt="">
+            <p class="eyebrow gold-text">Heal · Align · Transform</p>
+            <p class="fcontact"><a href="tel:+919560017319">+91 95600 17319</a><a href="tel:+917065861297">+91 70658 61297</a><a href="mailto:yantranaad137@gmail.com">yantranaad137@gmail.com</a></p>
+            <p class="flinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="sessions.html">Sessions</a><a href="contact.html">Contact</a><a href="contact.html#faq">FAQs</a><a href="https://www.instagram.com/yantranaad">Instagram</a></p>
+            <p class="fine">Sound healing is a wellness practice. It is not a medical treatment and does not replace professional healthcare.</p>
+            <p class="fine">Session photos and videos: Yantra Naad · Mood photos: reznik and Nitika Mehra (via Pinterest)</p>
+            <p class="fine">© 2026 Yantra Naad</p>
+        </footer>
+
+        <!-- Buttons that stay on screen: WhatsApp (laptop) and the bottom bar (phone) -->
+        <a class="wa-float" href="https://wa.me/919560017319" aria-label="Chat with us on WhatsApp"><img class="icon" src="images/whatsapp-white.svg" alt=""></a>
+        <div class="bar">
+            <a href="tel:+919560017319">Call</a>
+            <a href="https://wa.me/919560017319">WhatsApp</a>
+            <a href="contact.html#book">Enquire</a>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

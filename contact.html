@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact and booking | Yantra Naad</title>
+        <meta name="description" content="Book a sound session with Yantra Naad in Delhi NCR.">
+
+        <!-- Link preview when someone shares the site on WhatsApp or Instagram -->
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="Enquire | Yantra Naad">
+        <meta property="og:description" content="Group and one-to-one sound sessions across Delhi NCR, in English, Hindi and Hinglish. Heal · Align · Transform.">
+        <meta property="og:url" content="https://vidhulika51.github.io/yantra-naad/contact.html">
+        <meta property="og:image" content="https://vidhulika51.github.io/yantra-naad/images/preview.jpg">
+        <meta name="theme-color" content="#2B1C14">
+
+        <!-- Fonts: Fraunces for headings, Inter for body text -->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;1,400;1,500&amp;family=Inter:wght@400;600&amp;display=swap">
+        <link rel="icon" href="images/favicon.png">
+        <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!-- Top bar: logo, page links and the menu button -->
+        <header class="navbar">
+            <a class="logo" href="index.html"><img class="logo-img" src="images/logo.png" alt="" width="48" height="48">Yantra Naad</a>
+            <nav id="nav" aria-label="Main">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="sessions.html">Sessions</a>
+                <a class="active" href="contact.html" aria-current="page">Contact</a>
+                <a class="btn" href="contact.html#book">Enquire now</a>
+            </nav>
+            <button class="menu" id="menuBtn" type="button" aria-label="Open menu" aria-controls="drawer" aria-expanded="false"><span class="burger" aria-hidden="true"><span class="line"></span><span class="line"></span><span class="line"></span></span><span class="mtext">Menu</span></button>
+        </header>
+
+        <!-- Full menu that slides in from the right (opened by the Menu button) -->
+        <div class="shade" id="shade"></div>
+        <div class="drawer" id="drawer">
+            <div class="dtop">
+                <p class="dtitle" id="drawerTitle">Menu</p>
+                <button class="dclose" id="closeMenu" type="button" aria-label="Close menu">×</button>
+            </div>
+            <nav aria-label="All pages and sections">
+                <ul>
+                    <li><a href="index.html"><img class="icon" src="images/menu-home.svg" alt="">Home</a></li>
+                    <li>
+                        <a href="about.html"><img class="icon" src="images/menu-about-us.svg" alt="">About us</a>
+                        <ul class="sub">
+                            <li><a href="about.html#founders">Meet the founders</a></li>
+                            <li><a href="about.html#where">Where we hold sessions</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="sessions.html"><img class="icon" src="images/menu-sessions.svg" alt="">Sessions</a>
+                        <ul class="sub">
+                            <li><a href="sessions.html#sound-bath">Sound Bath + Guided Meditation</a></li>
+                            <li><a href="sessions.html#brain-entrainment">Brain Entrainment</a></li>
+                            <li><a href="sessions.html#cellular-detox">Cellular Detox</a></li>
+                            <li><a href="sessions.html#space-cleansing">Space Cleansing</a></li>
+                            <li><a href="sessions.html#instruments">Instruments we use</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="sessions.html#upcoming"><img class="icon" src="images/menu-upcoming-sessions.svg" alt="">Upcoming sessions</a></li>
+                    <li><a href="sessions.html#past"><img class="icon" src="images/menu-past-sessions.svg" alt="">Past sessions</a></li>
+                    <li>
+                        <a class="active" href="contact.html" aria-current="page"><img class="icon" src="images/menu-contact.svg" alt="">Contact</a>
+                        <ul class="sub">
+                            <li><a href="contact.html#book">Enquiry form</a></li>
+                            <li><a href="contact.html#before">Before you come</a></li>
+                            <li><a href="contact.html#faq">FAQs</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <p class="dgroup">Try it</p>
+                <ul>
+                    <li><a href="index.html#quiz"><img class="icon" src="images/menu-find-your-session.svg" alt="">Find your session</a></li>
+                    <li><a href="index.html#reviews"><img class="icon" src="images/menu-reviews.svg" alt="">Reviews</a></li>
+                    <li><a href="index.html#moments"><img class="icon" src="images/menu-session-moments.svg" alt="">Session moments</a></li>
+                    <li><a href="index.html#pause"><img class="icon" src="images/menu-one-minute-pause.svg" alt="">One-minute pause</a></li>
+                </ul>
+                <p class="dgroup">Connect with us</p>
+                <ul>
+                    <li><a href="https://wa.me/919560017319"><img class="icon" src="images/menu-whatsapp.svg" alt="">WhatsApp</a></li>
+                    <li><a href="https://www.instagram.com/yantranaad"><img class="icon" src="images/menu-instagram.svg" alt="">Instagram</a></li>
+                    <li><a href="tel:+919560017319"><img class="icon" src="images/menu-call-us.svg" alt="">Call us</a></li>
+                </ul>
+            </nav>
+            <a class="btn" href="contact.html#book">Enquire now</a>
+            <p class="dtag">Heal · Align · Transform</p>
+        </div>
+        <main>
+
+            <!-- Page title -->
+            <section class="banner">
+                <p class="eyebrow">Get in touch</p>
+                <h1>Enquire <span class="gold">now</span></h1>
+                <p class="hi" lang="hi">संपर्क करें</p>
+                <p class="lead">Fill this in and a WhatsApp chat opens with your message ready to send.</p>
+                <p class="note-hand">no long forms, just a quick hello</p>
+                <span class="bline"></span>
+            </section>
+
+            <!-- Enquiry form: opens WhatsApp with the message filled in -->
+            <section class="tint" id="book">
+                <form class="contact-form" id="enquiry" action="https://wa.me/919560017319">
+                    <label>Your name <input id="nameInput" type="text" maxlength="60" minlength="2" required></label>
+                    <div class="check-group">
+                        <p class="field-label">Sessions you are interested in (choose any)</p>
+                        <label class="check"><input class="session-check" type="checkbox" value="Sound Bath + Guided Meditation (group)"> Sound Bath + Guided Meditation (group)</label>
+                        <label class="check"><input class="session-check" type="checkbox" value="Sound Bath + Guided Meditation (personalized one-to-one)"> Sound Bath + Guided Meditation (personalized one-to-one)</label>
+                        <label class="check"><input class="session-check" type="checkbox" value="Brain Entrainment (one-to-one)"> Brain Entrainment (one-to-one)</label>
+                        <label class="check"><input class="session-check" type="checkbox" value="Cellular Detox (one-to-one)"> Cellular Detox (one-to-one)</label>
+                        <label class="check"><input class="session-check" type="checkbox" value="Space Cleansing (at your home)"> Space Cleansing (at your home)</label>
+                        <label class="check"><input class="session-check" type="checkbox" value="Small Protocols (30 minutes)"> Small Protocols (30 minutes)</label>
+                        <label class="check"><input class="session-check" type="checkbox" value="7 Chakra Healing"> 7 Chakra Healing</label>
+                    </div>
+                    <label>Preferred date (optional) <input id="dateInput" type="text" maxlength="40"></label>
+                    <label>Number of people <input id="peopleInput" type="number" value="1"></label>
+                    <label>Your area in Delhi NCR (optional) <input id="areaInput" type="text" maxlength="60"></label>
+                    <label>Anything you would like us to know (optional) <input id="noteInput" type="text" maxlength="300"></label>
+                    <input name="text" class="wa-message" id="waMessage" type="text" aria-label="WhatsApp message">
+                    <button class="btn" type="submit">Send enquiry</button>
+                    <p class="form-note">WhatsApp opens with your message ready. Nothing is sent until you press send there.</p>
+                </form>
+            </section>
+
+            <!-- Other ways to reach us -->
+            <section>
+                <div class="split">
+                    <img src="images/hands.jpg" alt="Hands holding a brass singing bowl and its wooden stick">
+                    <div>
+                        <p class="eyebrow">Other ways to reach us</p>
+                        <h2>Talk to <span class="gold">us</span></h2>
+                        <img class="orn" src="images/wave.svg" alt="">
+                        <ul class="reach">
+                            <li><span class="bold">WhatsApp</span><a href="https://wa.me/919560017319">+91 95600 17319</a> · <a href="https://wa.me/917065861297">+91 70658 61297</a></li>
+                            <li><span class="bold">Call</span><a href="tel:+919560017319">+91 95600 17319</a> · <a href="tel:+917065861297">+91 70658 61297</a></li>
+                            <li><span class="bold">Email</span><a href="mailto:yantranaad137@gmail.com">yantranaad137@gmail.com</a></li>
+                            <li><span class="bold">Instagram</span><a href="https://www.instagram.com/yantranaad">@yantranaad</a></li>
+                        </ul>
+                        <p class="small">Looking for where sessions happen? <a href="about.html#where">See where we hold sessions</a>.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tips before a session -->
+            <section class="tint" id="before">
+                <div class="center">
+                    <p class="eyebrow">Before you come</p>
+                    <h2>Ready to <span class="gold">pause</span></h2>
+                    <img class="orn" src="images/wave.svg" alt="">
+                    <ul class="ready">
+                        <li>Come fully hydrated.</li>
+                        <li>Wear light, bright clothes.</li>
+                        <li>You will wear an eye mask during the session.</li>
+                        <li>Keep your thoughts aside, surrender, and simply experience the sounds.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Frequently asked questions -->
+            <section id="faq">
+                <div class="head">
+                    <p class="eyebrow">Good to know</p>
+                    <h2>Frequently asked <span class="gold">questions</span></h2>
+                    <img class="orn" src="images/wave.svg" alt="">
+                </div>
+                <div class="faq">
+                    <div class="faq-item">
+                        <h3>
+                            <button class="faq-q" type="button" aria-controls="faq-1" aria-expanded="false">Do I need any experience?<span class="faq-sign" aria-hidden="true">+</span></button>
+                        </h3>
+                        <div class="faq-a" id="faq-1">
+                            <p>No. You do not need to know anything about sound or meditation before you come.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3>
+                            <button class="faq-q" type="button" aria-controls="faq-2" aria-expanded="false">Who are the sessions for?<span class="faq-sign" aria-hidden="true">+</span></button>
+                        </h3>
+                        <div class="faq-a" id="faq-2">
+                            <p>They are designed for all age groups. People often come to us when they feel stressed, are overthinking, sleep poorly, find it hard to focus or feel emotionally out of balance.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3>
+                            <button class="faq-q" type="button" aria-controls="faq-3" aria-expanded="false">Is there anyone who should not attend?<span class="faq-sign" aria-hidden="true">+</span></button>
+                        </h3>
+                        <div class="faq-a" id="faq-3">
+                            <p>Yes. If you are under treatment for a severe mental or physical health condition, we advise you not to join.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3>
+                            <button class="faq-q" type="button" aria-controls="faq-4" aria-expanded="false">Can you hold a session at our venue?<span class="faq-sign" aria-hidden="true">+</span></button>
+                        </h3>
+                        <div class="faq-a" id="faq-4">
+                            <p>Yes. We bring sessions to studios, schools, offices and other organisations; message us with the date, the number of people and your area.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h3>
+                            <button class="faq-q" type="button" aria-controls="faq-5" aria-expanded="false">Is this a medical treatment?<span class="faq-sign" aria-hidden="true">+</span></button>
+                        </h3>
+                        <div class="faq-a" id="faq-5">
+                            <p>No. Please keep following any advice from your doctor; a session is a time to rest and pause.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer: contact details and links -->
+        <footer class="footer">
+            <a class="logo flogo" href="index.html"><img src="images/logo.png" alt="" width="96" height="96">Yantra Naad</a>
+            <img class="orn" src="images/wave-light.svg" alt="">
+            <p class="eyebrow gold-text">Heal · Align · Transform</p>
+            <p class="fcontact"><a href="tel:+919560017319">+91 95600 17319</a><a href="tel:+917065861297">+91 70658 61297</a><a href="mailto:yantranaad137@gmail.com">yantranaad137@gmail.com</a></p>
+            <p class="flinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="sessions.html">Sessions</a><a href="contact.html">Contact</a><a href="contact.html#faq">FAQs</a><a href="https://www.instagram.com/yantranaad">Instagram</a></p>
+            <p class="fine">Sound healing is a wellness practice. It is not a medical treatment and does not replace professional healthcare.</p>
+            <p class="fine">Session photos and videos: Yantra Naad · Mood photos: reznik and Nitika Mehra (via Pinterest)</p>
+            <p class="fine">© 2026 Yantra Naad</p>
+        </footer>
+
+        <!-- Buttons that stay on screen: WhatsApp (laptop) and the bottom bar (phone) -->
+        <a class="wa-float" href="https://wa.me/919560017319" aria-label="Chat with us on WhatsApp"><img class="icon" src="images/whatsapp-white.svg" alt=""></a>
+        <div class="bar">
+            <a href="tel:+919560017319">Call</a>
+            <a href="https://wa.me/919560017319">WhatsApp</a>
+            <a href="contact.html#book">Enquire</a>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
